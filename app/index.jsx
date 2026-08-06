@@ -26,7 +26,7 @@ export default function RoleSelectionScreen() {
   const handleContinue = () => {
     if (selectedRole) {
       router.push({
-        pathname: '/login',
+        pathname: '/signup',
         params: { role: selectedRole },
       });
     }
